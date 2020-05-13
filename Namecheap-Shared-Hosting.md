@@ -32,19 +32,8 @@
     
     2.2 `pip install simple-mailer`
 
-    2.3 Edit the `passenger_wsgi.py` file in your application's home, e.g. `~/simple-mailer/passenger_wsgi.py`
+    2.3 Replace the `passenger_wsgi.py` file in your application's home, e.g. `~/simple-mailer/passenger_wsgi.py`, with the one provided in this project's [scripts/passenger_wsgi.py](https://github.com/zedr/simple-mailer/blob/master/wsgi/passenger_wsgi.py)
 
-    2.4. Replace the contents of the file so that it reads as follows, or copy over the file `scripts/passenger_wsgi.py`:
-    ```python
-    import os
-    import sys
-
-    from simple_mailer.web import get_application
-
-    sys.path.insert(0, os.path.dirname(__file__))
-
-    application = get_application()
-    ```
 3. Start the application
 
 4. Go to http://www.mydomain.com/simple-mailer and you should get the following response: `{"mailer": "/mail"}`. This indicates that the program has been installed correctly.
