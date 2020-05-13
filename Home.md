@@ -2,4 +2,4 @@
 
 ## Configuration
 
- - Namecheap Shared Hosting
+ - [[Namecheap Shared Hosting]]
