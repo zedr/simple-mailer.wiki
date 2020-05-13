@@ -34,7 +34,7 @@
 
     2.3 Edit the `passenger_wsgi.py` file in your application's home, e.g. `~/simple-mailer/passenger_wsgi.py`
 
-    2.4. Replace the contents of the file so that it reads as follows:
+    2.4. Replace the contents of the file so that it reads as follows, or copy over the file `scripts/passenger_wsgi.py`:
     ```python
     import os
     import sys
