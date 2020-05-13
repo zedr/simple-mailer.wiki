@@ -1,0 +1,1 @@
+# Namecheap Shared Hosting
